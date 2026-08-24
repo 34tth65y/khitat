@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>من نحن | خيارات</title>
+  <style>
+:root{--bg:#0f1115;--card:#181b22;--text:#e8eaed;--muted:#9aa0a6;--accent:#00c389;--accent-2:#ffb020;--radius:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.container{width:min(1000px,92%);margin:0 auto}
+.site-header{background:#0b0d11;border-bottom:1px solid #222;position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-size:22px;font-weight:800;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+.nav a{color:var(--muted);text-decoration:none;margin-inline-start:18px;font-size:15px}
+.nav a:hover{color:var(--text)}
+.article{padding:40px 0 60px;max-width:760px}
+.article h1{font-size:30px;margin-bottom:8px}
+.article p{margin-bottom:14px}
+.site-footer{border-top:1px solid #222;padding:24px 0;text-align:center;color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index.html" class="logo">خيــارات</a>
+      <nav class="nav">
+        <a href="/index.html">الرئيسية</a>
+        <a href="/about.html">من نحن</a>
+        <a href="/contact.html">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <h1>من نحن</h1>
+    <p>موقع مراجعات أفلييت High-Ticket — نرشّح منتجات عالية القيمة بمراجعات صادقة. نربح عمولة من المتجر عند شرائك عبر روابطنا، وأنت ما تدفع ريال زيادة.</p>
+    <p>لا يمثل الموقع جهة تجارية ولا يتطلب أي سجل رسمي — كل المحتوى توصيات شخصية.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>© <span id="year"></span> خيارات — موقع أفلييت.</p></div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
